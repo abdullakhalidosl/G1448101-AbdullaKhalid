@@ -1,0 +1,297 @@
+/* General Website Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Website Header */
+
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+
+/* Keyboard Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+nav a:focus-visible {
+    outline-color: #fca311;
+}
+
+/* Homepage Welcome Section */
+
+.hero {
+    background-color: #dbeafe;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #14213d;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+button,
+.hero-button {
+    display: inline-block;
+    background-color: #fca311;
+    color: #14213d;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover,
+.hero-button:hover {
+    background-color: #e69500;
+}
+
+/* Featured Attractions */
+
+.featured {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.featured h2 {
+    color: #14213d;
+    margin-bottom: 30px;
+}
+
+/* Attraction Cards */
+
+.attraction-card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    box-shadow: 0 2px 5px #dddddd;
+}
+
+.attraction-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.attraction-card h3 {
+    color: #14213d;
+    margin: 15px;
+}
+
+.attraction-card p {
+    padding: 0 15px;
+    margin-bottom: 10px;
+}
+
+.attraction-card button {
+    margin: 8px 10px;
+}
+
+/* Page Headings */
+
+.page-heading {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.page-heading h2 {
+    color: #14213d;
+    margin-bottom: 10px;
+}
+
+/* Search and Category Filter */
+
+.filters {
+    padding: 20px;
+    background-color: white;
+}
+
+.filters label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.filters p {
+    margin-top: 15px;
+}
+
+/* Form Fields */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #777777;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Attractions Page */
+
+.attractions-grid {
+    padding: 20px;
+}
+
+/* Attraction Details */
+
+.details {
+    background-color: #dbeafe;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* About and Contact Pages */
+
+.content-section {
+    background-color: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+.content-section h2,
+.content-section h3 {
+    color: #14213d;
+    margin-bottom: 15px;
+}
+
+.content-section p {
+    margin-bottom: 20px;
+}
+
+.about-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+/* Contact Form */
+
+form label {
+    display: block;
+    font-weight: bold;
+}
+
+form button {
+    width: 100%;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Favourites Page */
+
+.favourite-item {
+    background-color: #dbeafe;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+.remove-button {
+    background-color: #b91c1c;
+    color: white;
+}
+
+.remove-button:hover {
+    background-color: #991b1b;
+}
+
+/* Status Messages */
+
+#statusMessage,
+#noResults {
+    text-align: center;
+    padding: 10px;
+}
+
+#favouritesList {
+    margin-bottom: 20px;
+}
+
+/* Website Footer */
+
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}

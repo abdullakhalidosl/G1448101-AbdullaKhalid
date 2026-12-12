@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>London Explorer | Attractions</title>
+
+    <link rel="stylesheet" href="styles/mobile.css">
+    <link rel="stylesheet" href="styles/desktop.css">
+
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>London Explorer</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+
+            <h2>Explore London's Attractions</h2>
+
+            <p>Discover six of London's most popular attractions.</p>
+
+        </section>
+
+        <!-- Search and Category Filter -->
+        <section class="filters">
+
+            <label for="searchInput">Search attractions:</label>
+
+            <input type="search"
+                   id="searchInput"
+                   placeholder="Search attractions...">
+
+            <label for="categoryFilter">Category:</label>
+
+            <select id="categoryFilter">
+
+                <option value="all">All Categories</option>
+                <option value="landmark">Landmarks</option>
+                <option value="royal">Royal Attractions</option>
+                <option value="entertainment">Entertainment</option>
+                <option value="museum">Museums</option>
+                <option value="public-space">Public Spaces</option>
+
+            </select>
+
+            <p>
+                Saved favourites:
+                <span id="favouriteCount">0</span>
+            </p>
+
+        </section>
+
+        <p id="statusMessage" role="status"></p>
+
+        <p id="noResults" hidden>No attractions found.</p>
+
+        <section class="attractions-grid" aria-label="London attractions">
+
+            <!-- Attraction 1: Big Ben -->
+
+            <article class="attraction-card"
+                     data-category="landmark">
+
+                <img src="images/big-ben.jpg"
+                     alt="Big Ben and the Elizabeth Tower">
+
+                <h3>Big Ben</h3>
+
+                <p>One of London's most iconic landmarks.</p>
+
+                <p><strong>Category:</strong> Landmark</p>
+
+                <p><strong>Location:</strong> Westminster</p>
+
+                <button class="details-button"
+                        aria-expanded="false">
+                    View Details
+                </button>
+
+                <div class="details" hidden>
+
+                    <p>
+                        Big Ben is the famous bell inside the
+                        Elizabeth Tower at the Palace of Westminster.
+                    </p>
+
+                </div>
+
+                <button class="favourite-button"
+                        data-name="Big Ben">
+                    Add to Favourites
+                </button>
+
+            </article>
+
+            <!-- Attraction 2: Buckingham Palace -->
+
+            <article class="attraction-card"
+                     data-category="royal">
+
+                <img src="images/buckingham-palace.jpg"
+                     alt="Buckingham Palace exterior">
+
+                <h3>Buckingham Palace</h3>
+
+                <p>Discover London's famous royal residence.</p>
+
+                <p><strong>Category:</strong> Royal Attraction</p>
+
+                <p><strong>Location:</strong> Westminster</p>
+
+                <button class="details-button"
+                        aria-expanded="false">
+                    View Details
+                </button>
+
+                <div class="details" hidden>
+
+                    <p>
+                        Buckingham Palace is the official London
+                        residence of the British monarch and is
+                        famous for the Changing of the Guard.
+                    </p>
+
+                </div>
+
+                <button class="favourite-button"
+                        data-name="Buckingham Palace">
+                    Add to Favourites
+                </button>
+
+            </article>
+
+            <!-- Attraction 3: London Eye -->
+
+            <article class="attraction-card"
+                     data-category="entertainment">
+
+                <img src="images/london-eye.jpg"
+                     alt="London Eye observation wheel">
+
+                <h3>London Eye</h3>
+
+                <p>Experience panoramic views of the city.</p>
+
+                <p><strong>Category:</strong> Entertainment</p>
+
+                <p><strong>Location:</strong> South Bank</p>
+
+                <button class="details-button"
+                        aria-expanded="false">
+                    View Details
+                </button>
+
+                <div class="details" hidden>
+
+                    <p>
+                        The London Eye is a large observation wheel
+                        beside the River Thames, offering views
+                        across central London.
+                    </p>
+
+                </div>
+
+                <button class="favourite-button"
+                        data-name="London Eye">
+                    Add to Favourites
+                </button>
+
+            </article>
+
+            <!-- Attraction 4: British Museum -->
+
+            <article class="attraction-card"
+                     data-category="museum">
+
+                <img src="images/british-museum.jpg"
+                     alt="The British Museum entrance">
+
+                <h3>The British Museum</h3>
+
+                <p>Explore human history, art and culture.</p>
+
+                <p><strong>Category:</strong> Museum</p>
+
+                <p><strong>Location:</strong> Bloomsbury</p>
+
+                <button class="details-button"
+                        aria-expanded="false">
+                    View Details
+                </button>
+
+                <div class="details" hidden>
+
+                    <p>
+                        The British Museum contains historical
+                        objects from around the world, including
+                        the Rosetta Stone.
+                    </p>
+
+                </div>
+
+                <button class="favourite-button"
+                        data-name="The British Museum">
+                    Add to Favourites
+                </button>
+
+            </article>
+
+            <!-- Attraction 5: Tower Bridge -->
+
+            <article class="attraction-card"
+                     data-category="landmark">
+
+                <img src="images/tower-bridge.jpg"
+                     alt="Tower Bridge crossing the River Thames">
+
+                <h3>Tower Bridge</h3>
+
+                <p>Visit London's famous historic bridge.</p>
+
+                <p><strong>Category:</strong> Landmark</p>
+
+                <p><strong>Location:</strong> Tower Hamlets and Southwark</p>
+
+                <button class="details-button"
+                        aria-expanded="false">
+                    View Details
+                </button>
+
+                <div class="details" hidden>
+
+                    <p>
+                        Tower Bridge opened in 1894 and is famous
+                        for its two towers and movable bridge sections.
+                    </p>
+
+                </div>
+
+                <button class="favourite-button"
+                        data-name="Tower Bridge">
+                    Add to Favourites
+                </button>
+
+            </article>
+
+            <!-- Attraction 6: Trafalgar Square -->
+
+            <article class="attraction-card"
+                     data-category="public-space">
+
+                <img src="images/trafalgar-square.jpg"
+                     alt="Trafalgar Square and Nelson's Column">
+
+                <h3>Trafalgar Square</h3>
+
+                <p>Discover one of London's famous public squares.</p>
+
+                <p><strong>Category:</strong> Public Space</p>
+
+                <p><strong>Location:</strong> Westminster</p>
+
+                <button class="details-button"
+                        aria-expanded="false">
+                    View Details
+                </button>
+
+                <div class="details" hidden>
+
+                    <p>
+                        Trafalgar Square is known for Nelson's Column,
+                        fountains, statues and the nearby National Gallery.
+                    </p>
+
+                </div>
+
+                <button class="favourite-button"
+                        data-name="Trafalgar Square">
+                    Add to Favourites
+                </button>
+
+            </article>
+
+        </section>
+
+    </main>
+
+  <footer>
+
+    <h2>London Explorer</h2>
+
+    <p>Discover. Explore. Experience London.</p>
+
+    <p>&copy; 2026 London Explorer. All Rights Reserved.</p>
+
+    <p>Created as part of a Web Development university project.</p>
+
+</footer>
+
+</body>
+
+</html>
