@@ -1,0 +1,299 @@
+# London Explorer – City Guide Website
+
+## 1. Student Information
+
+- Student Name: [Abdulla Said Khalid]
+- Student ID: [G1448101]
+- Module: Web Development
+- Module Code: CPU4104-20C
+- Academic Level: Level 4
+- Year: 2026
+
+## 2. Project Introduction
+
+London Explorer is a responsive and interactive city
+guide website designed to help visitors discover
+popular tourist attractions in London.
+
+The purpose of this project is to demonstrate my
+understanding of HTML, CSS, JavaScript, responsive
+web design and DOM manipulation.
+
+The website allows users to explore attractions,
+search for locations, filter attractions by category
+and save their favourite places.
+
+## 3. Project Objectives
+
+- Develop a responsive city guide website.
+- Create five connected HTML pages.
+- Display six popular London attractions.
+- Implement interactive JavaScript functionality.
+- Allow users to add and remove favourite attractions.
+- Implement search and category filtering.
+- Create a contact form with validation.
+- Consider website accessibility and usability.
+
+## 4. Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- DOM Manipulation
+- Local Storage
+- Visual Studio Code
+- Live Server
+- Google Chrome Lighthouse
+- GitHub
+
+## 5. Website Pages
+
+### Home Page – index.html
+
+Introduces visitors to London and displays popular
+tourist attractions.
+
+### Attractions Page – attractions.html
+
+Displays six London attractions with photographs,
+descriptions, categories, locations and interactive
+buttons.
+
+### Favourites Page – favourites.html
+
+Allows users to view and remove their saved
+attractions. It also displays the total number
+of saved favourites.
+
+### About Page – about.html
+
+Provides information about London's history,
+culture and the purpose of the website.
+
+### Contact Page – contact.html
+
+Contains an enquiry form with JavaScript validation.
+
+## 6. London Attractions
+
+The website includes the following six attractions:
+
+1. Big Ben
+2. Buckingham Palace
+3. London Eye
+4. The British Museum
+5. Tower Bridge
+6. Trafalgar Square
+
+## 7. Project Folder Structure
+
+London City Guide/
+- index.html
+- attractions.html
+- favourites.html
+- about.html
+- contact.html
+- README.md
+- styles/
+  - mobile.css
+  - desktop.css
+- js/
+  - script.js
+- images/
+- evidence/
+
+## 8. Website Functionality
+
+The website includes the following features:
+
+- Navigation between five HTML pages.
+- Responsive layouts for different screen sizes.
+- Search attractions by name or keyword.
+- Filter attractions by category.
+- Show and hide attraction details.
+- Add attractions to favourites.
+- Remove attractions from favourites.
+- Prevent duplicate favourites.
+- Dynamically update the favourites counter.
+- Save favourite attractions using localStorage.
+- Validate contact form information.
+
+## 9. Responsive Web Design
+
+The website uses a mobile-first design approach.
+
+The mobile.css file contains the general styling
+of the website.
+
+The desktop.css file uses CSS media queries to
+adjust the layout for larger screen sizes.
+
+Attraction cards are displayed in:
+
+- One column on mobile devices.
+- Two columns on tablet devices.
+- Three columns on desktop computers.
+
+CSS Grid and Flexbox are used to organise
+the website layout.
+
+## 10. JavaScript and DOM Manipulation
+
+JavaScript is used to provide interactive
+functionality throughout the website.
+
+The following JavaScript methods are used:
+
+- getElementById()
+- querySelectorAll()
+- addEventListener()
+- createElement()
+- appendChild()
+- textContent
+- localStorage
+- push()
+- splice()
+
+These methods allow the website to respond to
+user interactions and dynamically update
+HTML content.
+
+## 11. Accessibility
+
+Accessibility features include:
+
+- Alternative text for images.
+- Semantic HTML elements.
+- Form labels.
+- Readable text and background colours.
+- Keyboard focus indicators.
+- Responsive website layouts.
+- Clear navigation links.
+
+## 12. Testing and Lighthouse Results
+
+Google Chrome Lighthouse is used to evaluate
+the website's performance, accessibility,
+best practices and SEO.
+
+### Before Improvements
+
+- Performance: [76]
+- Accessibility: [100]
+- Best Practices: [96]
+- SEO: [91]
+
+### Improvement 1
+
+[Describe the first improvement you made
+and explain why it was necessary.]
+
+### Improvement 2
+
+[Describe the second improvement you made
+and explain why it was necessary.]
+
+### After Improvements
+
+- Performance: [Enter score]
+- Accessibility: [Enter score]
+- Best Practices: [Enter score]
+- SEO: [Enter score]
+
+### Testing Evidence
+
+Website testing screenshots and Lighthouse
+reports are stored inside the evidence folder.
+
+## 13. Challenges and Solutions
+
+### Folder Structure
+
+During development, the CSS files and images
+were initially not loading correctly.
+
+The problem occurred because the HTML files
+were located outside the folder containing
+the styles and images.
+
+I resolved this problem by moving the HTML
+files into the correct project folder.
+
+### British Museum Image
+
+The British Museum photograph was not displaying
+because the actual image filename did not match
+the filename used in the HTML code.
+
+The issue was identified by comparing the image
+filename with the HTML image path.
+
+### Lighthouse Testing
+
+Initially, Lighthouse could not generate a report
+because the website was opened directly as a
+local HTML file.
+
+I learned that Lighthouse requires an HTTP or
+HTTPS address and that Live Server can be used
+to run the website locally.
+
+## 14. How to Run the Website
+
+1. Download or clone the project from GitHub.
+2. Open the project folder in Visual Studio Code.
+3. Install the Live Server extension.
+4. Open index.html.
+5. Right-click inside the HTML document.
+6. Select Open with Live Server.
+7. The website will open in the browser.
+
+## 15. Project Limitations
+
+This project is a front-end website developed
+without a backend server or database.
+
+The contact form demonstrates validation but
+does not send real enquiries.
+
+Favourite attractions are stored locally in
+the user's browser.
+
+## 16. Future Improvements
+
+Possible future improvements include:
+
+- Adding more London attractions.
+- Adding interactive maps.
+- Providing opening hours and ticket information.
+- Adding user accounts.
+- Connecting the website to a database.
+- Developing a working contact enquiry system.
+
+## 17. Image References
+
+- Big Ben: [Original image source and licence]
+- Buckingham Palace: [Original image source and licence]
+- London Eye: [Original image source and licence]
+- British Museum: [Original image source and licence]
+- Tower Bridge: [Original image source and licence]
+- Trafalgar Square: [Original image source and licence]
+
+## 18. Conclusion
+
+Developing London Explorer helped me improve
+my understanding of HTML, CSS, JavaScript,
+responsive web design and DOM manipulation.
+
+The project also helped me develop practical
+problem-solving, website testing and file
+organisation skills.
+
+## 19. Author
+
+Developed by: [Abdulla Said Khalid]
+
+Created as part of a Level 4 Web Development
+university assessment.
+
+2026
